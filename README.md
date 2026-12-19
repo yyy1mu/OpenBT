@@ -6,6 +6,8 @@ OpenBT starts with a **Bluetooth Classic Basic Rate (BR) baseband**. The goal is
 
 The first hardware target is **OmniCore SDR** (Zynq-7020 and AD9361). In the current experimental build, OpenBT runs as a **Peripheral**. A separate Bluetooth controller acts as the Central. The Linux host controls the board over USB; it does not schedule individual radio slots.
 
+[![OpenBT USB35P architecture: receive and transmit paths between the AD9361, Zynq FPGA, ARM Cortex-A9 and Linux host](docs/images/OpenBT-architecture.png)](docs/images/OpenBT-architecture.svg)
+
 ## What works today
 
 On the **USB35P** snapshot, a Linux peer reconnected using an existing bond, exchanged encrypted L2CAP data and recognized OpenBT as a HID keyboard. This is a baseband and interoperability experiment, not a general-purpose USB Bluetooth adapter or a qualified keyboard.

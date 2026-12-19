@@ -6,6 +6,8 @@ OpenBT 从**经典蓝牙基本速率（Bluetooth Classic Basic Rate，BR）基�
 
 **OmniCore SDR 是首个硬件平台，USB35P 是当前实验版本。** 板端使用 Zynq-7020 + AD9361，通过 CH32H417 与 Linux 上位机通信。OpenBT 作为外设（Peripheral），由单独的 Linux 或 macOS 蓝牙控制器作为中心端（Central）发起连接。FPGA 处理逐时隙收发，ARM 管理链路和配对，Linux 负责用户交互和上层协议。
 
+[![OpenBT USB35P 架构图：AD9361、Zynq FPGA、ARM Cortex-A9 与 Linux 上位机之间的收发及控制通路](docs/images/OpenBT-architecture.png)](docs/images/OpenBT-architecture.svg)
+
 实机已验证 Linux 旧绑定加密重连、L2CAP 双向分片和 HID 键盘识别，未发送按键。下一步是定位约 4 秒后连接停滞的问题，并完成 macOS 首次配对和服务发现。详见[实机状态与限制](#实机状态与限制)。这不是即插即用的通用 USB 蓝牙适配器，也不是通过蓝牙认证的键盘产品。
 
 本仓库是 USB35P 源码快照。ARM 应用和自定义 RTL 保留实测版本，FPGA 沿用 USB32 的冻结位流。主机和测试中的物理设备地址、主机名和历史目录名已替换，构建脚本改用外部工具链路径。**不含可刷写镜像、真实绑定、空口抓包或本地试验日志。**

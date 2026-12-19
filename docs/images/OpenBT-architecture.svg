@@ -1,0 +1,238 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="1600.0px" height="900.0px" viewBox="0 0 1600.0 900.0" version="1.1">
+  <title>OpenBT — Bluetooth Classic BR baseband on OmniCore SDR</title>
+  <desc>USB35P peripheral. Blue arrows show receive, red transmit, amber timing and RF selection, and green control. The FPGA handles timing and a shared AES-CCM engine. The ARM manages pairing and the Linux host handles upper protocols.</desc>
+  <defs/>
+  <sodipodi:namedview id="namedview1" inkscape:document-units="px" pagecolor="#ffffff" bordercolor="#666666"/>
+  <g id="layer1" inkscape:groupmode="layer" inkscape:label="01  Figure and device boundaries">
+    <rect id="rect1" style="fill:#FFFFFF;stroke:none;stroke-width:0" x="0" y="0" width="1600" height="900" rx="0" ry="0"/>
+    <text id="text2" style="font-family:Arial, Helvetica, sans-serif;font-size:40px;font-weight:bold;font-style:normal;fill:#122D4C;text-anchor:start" x="32" y="60">OpenBT</text>
+    <path id="path3" style="fill:none;stroke:#C9D7E5;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter" d="M 210,28 L 210,67"/>
+    <text id="text4" style="font-family:Arial, Helvetica, sans-serif;font-size:29px;font-weight:normal;font-style:normal;fill:#122D4C;text-anchor:start" x="233" y="57">Bluetooth Classic BR baseband</text>
+    <text id="text5" style="font-family:Arial, Helvetica, sans-serif;font-size:17px;font-weight:bold;font-style:normal;fill:#47617B;text-anchor:middle" x="731" y="42">OmniCore SDR</text>
+    <text id="text6" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:normal;font-style:normal;fill:#47617B;text-anchor:middle" x="731" y="63">USB35P</text>
+    <path id="path7" style="fill:none;stroke:#1F64B3;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter" d="M 840,48 L 884,48"/>
+    <path id="path8" style="fill:#1F64B3;stroke:none;stroke-width:0;stroke-linecap:butt;stroke-linejoin:miter" d="M 884,48 L 873.0,42.28 L 873.0,53.72 Z"/>
+    <text id="text9" style="font-family:Arial, Helvetica, sans-serif;font-size:20px;font-weight:normal;font-style:normal;fill:#122D4C;text-anchor:start" x="897" y="55">Receive</text>
+    <path id="path10" style="fill:none;stroke:#C34239;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter" d="M 1011,48 L 1055,48"/>
+    <path id="path11" style="fill:#C34239;stroke:none;stroke-width:0;stroke-linecap:butt;stroke-linejoin:miter" d="M 1055,48 L 1044.0,42.28 L 1044.0,53.72 Z"/>
+    <text id="text12" style="font-family:Arial, Helvetica, sans-serif;font-size:20px;font-weight:normal;font-style:normal;fill:#122D4C;text-anchor:start" x="1068" y="55">Transmit</text>
+    <path id="path13" style="fill:none;stroke:#B26B05;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter" d="M 1188,48 L 1232,48"/>
+    <path id="path14" style="fill:#B26B05;stroke:none;stroke-width:0;stroke-linecap:butt;stroke-linejoin:miter" d="M 1232,48 L 1221.0,42.28 L 1221.0,53.72 Z"/>
+    <text id="text15" style="font-family:Arial, Helvetica, sans-serif;font-size:20px;font-weight:normal;font-style:normal;fill:#122D4C;text-anchor:start" x="1245" y="55">Timing / RF</text>
+    <path id="path16" style="fill:none;stroke:#007861;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter" d="M 1397,48 L 1441,48"/>
+    <path id="path17" style="fill:#007861;stroke:none;stroke-width:0;stroke-linecap:butt;stroke-linejoin:miter" d="M 1441,48 L 1430.0,42.28 L 1430.0,53.72 Z"/>
+    <text id="text18" style="font-family:Arial, Helvetica, sans-serif;font-size:20px;font-weight:normal;font-style:normal;fill:#122D4C;text-anchor:start" x="1454" y="55">Control</text>
+    <path id="path19" style="fill:none;stroke:#C9D7E5;stroke-width:1.5;stroke-linecap:butt;stroke-linejoin:miter" d="M 32,84 L 1568,84"/>
+    <rect id="rect20" style="fill:#F4F8FC;stroke:#496D93;stroke-width:1.8" x="32" y="103" width="164" height="553" rx="0" ry="0"/>
+    <rect id="rect21" style="fill:#DBE9F6;stroke:#496D93;stroke-width:1.8" x="32" y="103" width="164" height="49" rx="0" ry="0"/>
+    <text id="text22" style="font-family:Arial, Helvetica, sans-serif;font-size:23px;font-weight:bold;font-style:normal;fill:#122D4C;text-anchor:middle" x="114.0" y="135">AD9361</text>
+    <rect id="rect23" style="fill:#FFFFFF;stroke:#496D93;stroke-width:1.8" x="270" y="103" width="940" height="553" rx="0" ry="0"/>
+    <rect id="rect24" style="fill:#E6F1FB;stroke:#496D93;stroke-width:1.8" x="270" y="103" width="940" height="49" rx="0" ry="0"/>
+    <text id="text25" style="font-family:Arial, Helvetica, sans-serif;font-size:23px;font-weight:bold;font-style:normal;fill:#122D4C;text-anchor:middle" x="740.0" y="135">Zynq-7020   /   FPGA programmable logic</text>
+    <rect id="rect26" style="fill:#EAF3FC;stroke:#496D93;stroke-width:1.8" x="1284" y="103" width="284" height="553" rx="0" ry="0"/>
+    <rect id="rect27" style="fill:#CDE3F7;stroke:#496D93;stroke-width:1.8" x="1284" y="103" width="284" height="49" rx="0" ry="0"/>
+    <text id="text28" style="font-family:Arial, Helvetica, sans-serif;font-size:23px;font-weight:bold;font-style:normal;fill:#122D4C;text-anchor:middle" x="1426.0" y="135">ARM Cortex-A9</text>
+  </g>
+  <g id="layer2" inkscape:groupmode="layer" inkscape:label="02  RF transceiver">
+    <rect id="rect29" style="fill:#FFFFFF;stroke:#496D93;stroke-width:1.65" x="46" y="177" width="136" height="76" rx="0" ry="0"/>
+    <text id="text30" style="font-family:Arial, Helvetica, sans-serif;font-size:20px;font-weight:bold;font-style:normal;fill:#122D4C;text-anchor:middle" x="114.0" y="211.0">Fast Lock</text>
+    <text id="text31" style="font-family:Arial, Helvetica, sans-serif;font-size:17px;font-weight:normal;font-style:normal;fill:#47617B;text-anchor:middle" x="114.0" y="236.0">RX / TX PLL</text>
+    <rect id="rect32" style="fill:#FFFFFF;stroke:#1F64B3;stroke-width:1.65" x="46" y="319" width="136" height="82" rx="0" ry="0"/>
+    <text id="text33" style="font-family:Arial, Helvetica, sans-serif;font-size:21px;font-weight:bold;font-style:normal;fill:#1F64B3;text-anchor:middle" x="114.0" y="356.0">RX ADC</text>
+    <text id="text34" style="font-family:Arial, Helvetica, sans-serif;font-size:19px;font-weight:normal;font-style:normal;fill:#47617B;text-anchor:middle" x="114.0" y="381.0">I / Q</text>
+    <rect id="rect35" style="fill:#FFFFFF;stroke:#C34239;stroke-width:1.65" x="46" y="519" width="136" height="82" rx="0" ry="0"/>
+    <text id="text36" style="font-family:Arial, Helvetica, sans-serif;font-size:21px;font-weight:bold;font-style:normal;fill:#C34239;text-anchor:middle" x="114.0" y="556.0">TX DAC</text>
+    <text id="text37" style="font-family:Arial, Helvetica, sans-serif;font-size:19px;font-weight:normal;font-style:normal;fill:#47617B;text-anchor:middle" x="114.0" y="581.0">I / Q</text>
+    <text id="text38" style="font-family:Arial, Helvetica, sans-serif;font-size:22px;font-weight:bold;font-style:normal;fill:#122D4C;text-anchor:middle" x="114" y="451">2.4 GHz</text>
+    <text id="text39" style="font-family:Arial, Helvetica, sans-serif;font-size:17px;font-weight:normal;font-style:normal;fill:#47617B;text-anchor:middle" x="114" y="478">1 RX  /  1 TX</text>
+    <text id="text40" style="font-family:Arial, Helvetica, sans-serif;font-size:19px;font-weight:bold;font-style:normal;fill:#122D4C;text-anchor:middle" x="114" y="637">30.72 MS/s</text>
+    <text id="text41" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:bold;font-style:normal;fill:#47617B;text-anchor:middle" x="233" y="347">LVDS</text>
+    <text id="text42" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:normal;font-style:normal;fill:#47617B;text-anchor:middle" x="233" y="386">I/Q</text>
+    <text id="text43" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:bold;font-style:normal;fill:#47617B;text-anchor:middle" x="233" y="547">LVDS</text>
+    <text id="text44" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:normal;font-style:normal;fill:#47617B;text-anchor:middle" x="233" y="586">I/Q</text>
+    <path id="path45" style="fill:none;stroke:#1F64B3;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter" d="M 182,360 L 291,360"/>
+    <path id="path46" style="fill:#1F64B3;stroke:none;stroke-width:0;stroke-linecap:butt;stroke-linejoin:miter" d="M 291,360 L 281.0,354.8 L 281.0,365.2 Z"/>
+    <path id="path47" style="fill:none;stroke:#C34239;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter" d="M 291,560 L 182,560"/>
+    <path id="path48" style="fill:#C34239;stroke:none;stroke-width:0;stroke-linecap:butt;stroke-linejoin:miter" d="M 182,560 L 192.0,565.2 L 192.0,554.8 Z"/>
+  </g>
+  <g id="layer3" inkscape:groupmode="layer" inkscape:label="03  Slot timing and frequency selection">
+    <rect id="rect49" style="fill:#FFFAEF;stroke:#AE823D;stroke-width:1.65" x="291" y="177" width="164" height="76" rx="0" ry="0"/>
+    <text id="text50" style="font-family:Arial, Helvetica, sans-serif;font-size:21px;font-weight:bold;font-style:normal;fill:#122D4C;text-anchor:middle" x="373.0" y="211.0">RF tuner</text>
+    <text id="text51" style="font-family:Arial, Helvetica, sans-serif;font-size:17.5px;font-weight:normal;font-style:normal;fill:#47617B;text-anchor:middle" x="373.0" y="236.0">6 LO windows</text>
+    <rect id="rect52" style="fill:#FFFAEF;stroke:#AE823D;stroke-width:1.65" x="536" y="177" width="164" height="76" rx="0" ry="0"/>
+    <text id="text53" style="font-family:Arial, Helvetica, sans-serif;font-size:21px;font-weight:bold;font-style:normal;fill:#122D4C;text-anchor:middle" x="618.0" y="211.0">Hop kernel</text>
+    <text id="text54" style="font-family:Arial, Helvetica, sans-serif;font-size:17.5px;font-weight:normal;font-style:normal;fill:#47617B;text-anchor:middle" x="618.0" y="236.0">79 channels</text>
+    <rect id="rect55" style="fill:#FFFAEF;stroke:#AE823D;stroke-width:1.65" x="781" y="177" width="164" height="76" rx="0" ry="0"/>
+    <text id="text56" style="font-family:Arial, Helvetica, sans-serif;font-size:21px;font-weight:bold;font-style:normal;fill:#122D4C;text-anchor:middle" x="863.0" y="211.0">Slot clock</text>
+    <text id="text57" style="font-family:Arial, Helvetica, sans-serif;font-size:17.5px;font-weight:normal;font-style:normal;fill:#47617B;text-anchor:middle" x="863.0" y="236.0">625 µs slots</text>
+    <rect id="rect58" style="fill:#FFFAEF;stroke:#AE823D;stroke-width:1.65" x="1026" y="177" width="164" height="76" rx="0" ry="0"/>
+    <text id="text59" style="font-family:Arial, Helvetica, sans-serif;font-size:21px;font-weight:bold;font-style:normal;fill:#122D4C;text-anchor:middle" x="1108.0" y="211.0">Scan / sync</text>
+    <text id="text60" style="font-family:Arial, Helvetica, sans-serif;font-size:17.5px;font-weight:normal;font-style:normal;fill:#47617B;text-anchor:middle" x="1108.0" y="236.0">Inquiry · Page</text>
+    <path id="path61" style="fill:none;stroke:#B26B05;stroke-width:2.5;stroke-linecap:butt;stroke-linejoin:miter" d="M 291,215 L 182,215"/>
+    <path id="path62" style="fill:#B26B05;stroke:none;stroke-width:0;stroke-linecap:butt;stroke-linejoin:miter" d="M 182,215 L 192.0,220.2 L 192.0,209.8 Z"/>
+    <text id="text63" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:bold;font-style:normal;fill:#B26B05;text-anchor:middle" x="236.5" y="200">Profile</text>
+    <path id="path64" style="fill:none;stroke:#B26B05;stroke-width:2.5;stroke-linecap:butt;stroke-linejoin:miter" d="M 536,215 L 455,215"/>
+    <path id="path65" style="fill:#B26B05;stroke:none;stroke-width:0;stroke-linecap:butt;stroke-linejoin:miter" d="M 455,215 L 465.0,220.2 L 465.0,209.8 Z"/>
+    <text id="text66" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:bold;font-style:normal;fill:#B26B05;text-anchor:middle" x="495.5" y="200">Ch.</text>
+    <path id="path67" style="fill:none;stroke:#B26B05;stroke-width:2.5;stroke-linecap:butt;stroke-linejoin:miter" d="M 781,215 L 700,215"/>
+    <path id="path68" style="fill:#B26B05;stroke:none;stroke-width:0;stroke-linecap:butt;stroke-linejoin:miter" d="M 700,215 L 710.0,220.2 L 710.0,209.8 Z"/>
+    <text id="text69" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:bold;font-style:normal;fill:#B26B05;text-anchor:middle" x="740.5" y="200">CLK</text>
+    <path id="path70" style="fill:none;stroke:#B26B05;stroke-width:2.5;stroke-linecap:butt;stroke-linejoin:miter" d="M 1026,215 L 945,215"/>
+    <path id="path71" style="fill:#B26B05;stroke:none;stroke-width:0;stroke-linecap:butt;stroke-linejoin:miter" d="M 945,215 L 955.0,220.2 L 955.0,209.8 Z"/>
+    <text id="text72" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:bold;font-style:normal;fill:#B26B05;text-anchor:middle" x="985.5" y="200">FHS</text>
+    <path id="path73" style="fill:none;stroke:#B26B05;stroke-width:2.5;stroke-linecap:butt;stroke-linejoin:miter" d="M 373,253 L 373,319"/>
+    <path id="path74" style="fill:#B26B05;stroke:none;stroke-width:0;stroke-linecap:butt;stroke-linejoin:miter" d="M 373,319 L 378.2,309.0 L 367.8,309.0 Z"/>
+    <path id="path75" style="fill:none;stroke:#B26B05;stroke-width:2.2;stroke-linecap:butt;stroke-linejoin:miter" d="M 373,282 L 280,282 L 280,505 L 373,505 L 373,519"/>
+    <path id="path76" style="fill:#B26B05;stroke:none;stroke-width:0;stroke-linecap:butt;stroke-linejoin:miter" d="M 373,519 L 378.2,509.0 L 367.8,509.0 Z"/>
+    <circle id="circle77" style="fill:#B26B05;stroke:none" cx="373" cy="282" r="4.3"/>
+    <text id="text78" style="font-family:Arial, Helvetica, sans-serif;font-size:17px;font-weight:bold;font-style:normal;fill:#B26B05;text-anchor:start" x="386" y="288">NCO phase step</text>
+    <path id="path79" style="fill:none;stroke:#FFFFFF;stroke-width:10;stroke-linecap:butt;stroke-linejoin:miter" d="M 274,360 L 286,360"/>
+    <path id="path80" style="fill:none;stroke:#1F64B3;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter" d="M 274,360 L 291,360"/>
+    <path id="path81" style="fill:#1F64B3;stroke:none;stroke-width:0;stroke-linecap:butt;stroke-linejoin:miter" d="M 291,360 L 281.0,354.8 L 281.0,365.2 Z"/>
+    <path id="path82" style="fill:none;stroke:#B26B05;stroke-width:2.5;stroke-linecap:butt;stroke-linejoin:miter" d="M 863,253 L 863,282 L 769,282 L 769,319"/>
+    <path id="path83" style="fill:#B26B05;stroke:none;stroke-width:0;stroke-linecap:butt;stroke-linejoin:miter" d="M 769,319 L 774.2,309.0 L 763.8,309.0 Z"/>
+    <text id="text84" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:bold;font-style:normal;fill:#B26B05;text-anchor:middle" x="803" y="274">Slot</text>
+    <path id="path86" style="fill:none;stroke:#B26B05;stroke-width:2.2;stroke-linecap:butt;stroke-linejoin:miter" d="M 819,319 L 819,302 L 1110,302 L 1110,253"/>
+    <path id="path87" style="fill:#B26B05;stroke:none;stroke-width:0;stroke-linecap:butt;stroke-linejoin:miter" d="M 1110,253 L 1104.8,263.0 L 1115.2,263.0 Z"/>
+    <text id="text88" style="font-family:Arial, Helvetica, sans-serif;font-size:17px;font-weight:bold;font-style:normal;fill:#B26B05;text-anchor:middle" x="1000" y="292">FHS timing</text>
+  </g>
+  <g id="layer4" inkscape:groupmode="layer" inkscape:label="04  RX and TX processing">
+    <rect id="rect89" style="fill:#FFFFFF;stroke:#496D93;stroke-width:1.65" x="291" y="319" width="164" height="82" rx="0" ry="0"/>
+    <text id="text90" style="font-family:Arial, Helvetica, sans-serif;font-size:20px;font-weight:bold;font-style:normal;fill:#122D4C;text-anchor:middle" x="373.0" y="356.0">Downconvert</text>
+    <text id="text91" style="font-family:Arial, Helvetica, sans-serif;font-size:17px;font-weight:normal;font-style:normal;fill:#47617B;text-anchor:middle" x="373.0" y="381.0">Channel filter</text>
+    <rect id="rect92" style="fill:#FFFFFF;stroke:#496D93;stroke-width:1.65" x="489" y="319" width="164" height="82" rx="0" ry="0"/>
+    <text id="text93" style="font-family:Arial, Helvetica, sans-serif;font-size:20px;font-weight:bold;font-style:normal;fill:#122D4C;text-anchor:middle" x="571.0" y="356.0">GFSK RX</text>
+    <text id="text94" style="font-family:Arial, Helvetica, sans-serif;font-size:17px;font-weight:normal;font-style:normal;fill:#47617B;text-anchor:middle" x="571.0" y="381.0">Demodulate</text>
+    <rect id="rect95" style="fill:#FFFFFF;stroke:#496D93;stroke-width:1.65" x="687" y="319" width="164" height="82" rx="0" ry="0"/>
+    <text id="text96" style="font-family:Arial, Helvetica, sans-serif;font-size:20px;font-weight:bold;font-style:normal;fill:#122D4C;text-anchor:middle" x="769.0" y="356.0">Packet RX</text>
+    <text id="text97" style="font-family:Arial, Helvetica, sans-serif;font-size:17px;font-weight:normal;font-style:normal;fill:#47617B;text-anchor:middle" x="769.0" y="381.0">HEC · FEC · CRC</text>
+    <rect id="rect98" style="fill:#E6F1FB;stroke:#1F64B3;stroke-width:1.65" x="1083" y="319" width="107" height="82" rx="0" ry="0"/>
+    <text id="text99" style="font-family:Arial, Helvetica, sans-serif;font-size:19px;font-weight:bold;font-style:normal;fill:#1F64B3;text-anchor:middle" x="1136.5" y="356.0">RX FIFO</text>
+    <text id="text100" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:normal;font-style:normal;fill:#47617B;text-anchor:middle" x="1136.5" y="381.0">To CPU</text>
+    <path id="path101" style="fill:none;stroke:#1F64B3;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter" d="M 455,360 L 489,360"/>
+    <path id="path102" style="fill:#1F64B3;stroke:none;stroke-width:0;stroke-linecap:butt;stroke-linejoin:miter" d="M 489,360 L 479.0,354.8 L 479.0,365.2 Z"/>
+    <path id="path103" style="fill:none;stroke:#1F64B3;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter" d="M 653,360 L 687,360"/>
+    <path id="path104" style="fill:#1F64B3;stroke:none;stroke-width:0;stroke-linecap:butt;stroke-linejoin:miter" d="M 687,360 L 677.0,354.8 L 677.0,365.2 Z"/>
+    <path id="path105" style="fill:none;stroke:#1F64B3;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter" d="M 851,360 L 885,360"/>
+    <path id="path106" style="fill:#1F64B3;stroke:none;stroke-width:0;stroke-linecap:butt;stroke-linejoin:miter" d="M 885,360 L 875.0,354.8 L 875.0,365.2 Z"/>
+    <path id="path107" style="fill:none;stroke:#1F64B3;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter" d="M 1049,360 L 1083,360"/>
+    <path id="path108" style="fill:#1F64B3;stroke:none;stroke-width:0;stroke-linecap:butt;stroke-linejoin:miter" d="M 1083,360 L 1073.0,354.8 L 1073.0,365.2 Z"/>
+    <rect id="rect109" style="fill:#FFFFFF;stroke:#496D93;stroke-width:1.65" x="291" y="519" width="164" height="82" rx="0" ry="0"/>
+    <text id="text110" style="font-family:Arial, Helvetica, sans-serif;font-size:20px;font-weight:bold;font-style:normal;fill:#122D4C;text-anchor:middle" x="373.0" y="556.0">Upconvert</text>
+    <text id="text111" style="font-family:Arial, Helvetica, sans-serif;font-size:17px;font-weight:normal;font-style:normal;fill:#47617B;text-anchor:middle" x="373.0" y="581.0">TX gating</text>
+    <rect id="rect112" style="fill:#FFFFFF;stroke:#496D93;stroke-width:1.65" x="489" y="519" width="164" height="82" rx="0" ry="0"/>
+    <text id="text113" style="font-family:Arial, Helvetica, sans-serif;font-size:20px;font-weight:bold;font-style:normal;fill:#122D4C;text-anchor:middle" x="571.0" y="556.0">GFSK TX</text>
+    <text id="text114" style="font-family:Arial, Helvetica, sans-serif;font-size:17px;font-weight:normal;font-style:normal;fill:#47617B;text-anchor:middle" x="571.0" y="581.0">Modulate</text>
+    <rect id="rect115" style="fill:#FFFFFF;stroke:#496D93;stroke-width:1.65" x="687" y="519" width="164" height="82" rx="0" ry="0"/>
+    <text id="text116" style="font-family:Arial, Helvetica, sans-serif;font-size:20px;font-weight:bold;font-style:normal;fill:#122D4C;text-anchor:middle" x="769.0" y="556.0">Packet TX</text>
+    <text id="text117" style="font-family:Arial, Helvetica, sans-serif;font-size:17px;font-weight:normal;font-style:normal;fill:#47617B;text-anchor:middle" x="769.0" y="581.0">CRC · FEC · HEC</text>
+    <rect id="rect118" style="fill:#FFF3F0;stroke:#C34239;stroke-width:1.65" x="1083" y="519" width="107" height="82" rx="0" ry="0"/>
+    <text id="text119" style="font-family:Arial, Helvetica, sans-serif;font-size:19px;font-weight:bold;font-style:normal;fill:#C34239;text-anchor:middle" x="1136.5" y="556.0">TX FIFO</text>
+    <text id="text120" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:normal;font-style:normal;fill:#47617B;text-anchor:middle" x="1136.5" y="581.0">From CPU</text>
+    <path id="path121" style="fill:none;stroke:#C34239;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter" d="M 489,560 L 455,560"/>
+    <path id="path122" style="fill:#C34239;stroke:none;stroke-width:0;stroke-linecap:butt;stroke-linejoin:miter" d="M 455,560 L 465.0,565.2 L 465.0,554.8 Z"/>
+    <path id="path123" style="fill:none;stroke:#C34239;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter" d="M 687,560 L 653,560"/>
+    <path id="path124" style="fill:#C34239;stroke:none;stroke-width:0;stroke-linecap:butt;stroke-linejoin:miter" d="M 653,560 L 663.0,565.2 L 663.0,554.8 Z"/>
+    <path id="path125" style="fill:none;stroke:#C34239;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter" d="M 885,560 L 851,560"/>
+    <path id="path126" style="fill:#C34239;stroke:none;stroke-width:0;stroke-linecap:butt;stroke-linejoin:miter" d="M 851,560 L 861.0,565.2 L 861.0,554.8 Z"/>
+    <path id="path127" style="fill:none;stroke:#C34239;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter" d="M 1083,560 L 1049,560"/>
+    <path id="path128" style="fill:#C34239;stroke:none;stroke-width:0;stroke-linecap:butt;stroke-linejoin:miter" d="M 1049,560 L 1059.0,565.2 L 1059.0,554.8 Z"/>
+  </g>
+  <g id="layer5" inkscape:groupmode="layer" inkscape:label="05  Link and shared crypto">
+    <rect id="rect129" style="fill:#F1F6FC;stroke:#496D93;stroke-width:1.6" x="885" y="319" width="164" height="282" rx="0" ry="0"/>
+    <rect id="rect130" style="fill:#E6F1FB;stroke:#496D93;stroke-width:1.5" x="885" y="319" width="164" height="82" rx="0" ry="0"/>
+    <text id="text131" style="font-family:Arial, Helvetica, sans-serif;font-size:20px;font-weight:bold;font-style:normal;fill:#1F64B3;text-anchor:middle" x="967" y="356">Decrypt</text>
+    <text id="text132" style="font-family:Arial, Helvetica, sans-serif;font-size:17px;font-weight:normal;font-style:normal;fill:#47617B;text-anchor:middle" x="967" y="380">Verify MIC</text>
+    <rect id="rect133" style="fill:#FFF3F0;stroke:#496D93;stroke-width:1.5" x="885" y="519" width="164" height="82" rx="0" ry="0"/>
+    <text id="text134" style="font-family:Arial, Helvetica, sans-serif;font-size:20px;font-weight:bold;font-style:normal;fill:#C34239;text-anchor:middle" x="967" y="556">Encrypt</text>
+    <text id="text135" style="font-family:Arial, Helvetica, sans-serif;font-size:17px;font-weight:normal;font-style:normal;fill:#47617B;text-anchor:middle" x="967" y="580">Append MIC</text>
+    <text id="text136" style="font-family:Arial, Helvetica, sans-serif;font-size:22px;font-weight:bold;font-style:normal;fill:#122D4C;text-anchor:middle" x="967" y="442">AES-CCM</text>
+    <text id="text137" style="font-family:Arial, Helvetica, sans-serif;font-size:18px;font-weight:normal;font-style:normal;fill:#47617B;text-anchor:middle" x="967" y="468">Shared core</text>
+    <text id="text138" style="font-family:Arial, Helvetica, sans-serif;font-size:16.5px;font-weight:normal;font-style:normal;fill:#47617B;text-anchor:middle" x="967" y="491">TX / RX counters</text>
+    <rect id="rect139" style="fill:#F3F7FB;stroke:#496D93;stroke-width:1.6" x="687" y="429" width="164" height="62" rx="0" ry="0"/>
+    <text id="text140" style="font-family:Arial, Helvetica, sans-serif;font-size:21px;font-weight:bold;font-style:normal;fill:#122D4C;text-anchor:middle" x="769" y="454">ARQ</text>
+    <text id="text141" style="font-family:Arial, Helvetica, sans-serif;font-size:16.5px;font-weight:normal;font-style:normal;fill:#47617B;text-anchor:middle" x="769" y="477">ACK · SEQN · Retry</text>
+    <path id="path142" style="fill:none;stroke:#1F64B3;stroke-width:2.5;stroke-linecap:butt;stroke-linejoin:miter" d="M 769,401 L 769,429"/>
+    <path id="path143" style="fill:#1F64B3;stroke:none;stroke-width:0;stroke-linecap:butt;stroke-linejoin:miter" d="M 769,429 L 774.2,419.0 L 763.8,419.0 Z"/>
+    <path id="path144" style="fill:none;stroke:#C34239;stroke-width:2.5;stroke-linecap:butt;stroke-linejoin:miter" d="M 769,491 L 769,519"/>
+    <path id="path145" style="fill:#C34239;stroke:none;stroke-width:0;stroke-linecap:butt;stroke-linejoin:miter" d="M 769,519 L 774.2,509.0 L 763.8,509.0 Z"/>
+    <path id="path146" style="fill:none;stroke:#007861;stroke-width:2.4;stroke-linecap:butt;stroke-linejoin:miter" d="M 885,460 L 851,460"/>
+    <path id="path147" style="fill:#007861;stroke:none;stroke-width:0;stroke-linecap:butt;stroke-linejoin:miter" d="M 851,460 L 861.0,465.2 L 861.0,454.8 Z"/>
+    <path id="path148" style="fill:none;stroke:#007861;stroke-width:2.4;stroke-linecap:butt;stroke-linejoin:miter" d="M 1083,460 L 1049,460"/>
+    <path id="path149" style="fill:#007861;stroke:none;stroke-width:0;stroke-linecap:butt;stroke-linejoin:miter" d="M 1049,460 L 1059.0,465.2 L 1059.0,454.8 Z"/>
+    <rect id="rect150" style="fill:#E4F6EF;stroke:#007861;stroke-width:1.6" x="1083" y="429" width="107" height="62" rx="0" ry="0"/>
+    <text id="text151" style="font-family:Arial, Helvetica, sans-serif;font-size:18px;font-weight:bold;font-style:normal;fill:#007861;text-anchor:middle" x="1136.5" y="454">Session</text>
+    <text id="text152" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:normal;font-style:normal;fill:#47617B;text-anchor:middle" x="1136.5" y="477">Key · IV</text>
+    <text id="text153" style="font-family:Arial, Helvetica, sans-serif;font-size:18px;font-weight:bold;font-style:normal;fill:#122D4C;text-anchor:start" x="291" y="638">BR payloads</text>
+    <text id="text154" style="font-family:Arial, Helvetica, sans-serif;font-size:18px;font-weight:normal;font-style:normal;fill:#47617B;text-anchor:start" x="416" y="638">DM1 / DH1</text>
+    <text id="text155" style="font-family:Arial, Helvetica, sans-serif;font-size:17px;font-weight:normal;font-style:normal;fill:#47617B;text-anchor:end" x="1190" y="638">Plain packets bypass AES-CCM before encryption starts.</text>
+  </g>
+  <g id="layer6" inkscape:groupmode="layer" inkscape:label="06  Slot pair illustration">
+    <text id="text156" style="font-family:Arial, Helvetica, sans-serif;font-size:18px;font-weight:bold;font-style:normal;fill:#1F64B3;text-anchor:middle" x="380" y="447">RX slot</text>
+    <text id="text157" style="font-family:Arial, Helvetica, sans-serif;font-size:18px;font-weight:bold;font-style:normal;fill:#C34239;text-anchor:middle" x="565" y="447">TX reply slot</text>
+    <path id="path158" style="fill:none;stroke:#1F64B3;stroke-width:2.7;stroke-linecap:butt;stroke-linejoin:miter" d="M 291,482 L 301,482 L 301,463 L 446,463 L 446,482 L 472,482"/>
+    <path id="path159" style="fill:none;stroke:#C34239;stroke-width:2.7;stroke-linecap:butt;stroke-linejoin:miter" d="M 472,482 L 486,482 L 486,463 L 630,463 L 630,482 L 653,482"/>
+    <path id="path160" style="fill:none;stroke:#C9D7E5;stroke-width:1.6;stroke-linecap:butt;stroke-linejoin:miter" d="M 472,422 L 472,495"/>
+  </g>
+  <g id="layer7" inkscape:groupmode="layer" inkscape:label="07  ARM and AXI">
+    <rect id="rect161" style="fill:#FFFFFF;stroke:#496D93;stroke-width:1.65" x="1302" y="177" width="248" height="76" rx="0" ry="0"/>
+    <text id="text162" style="font-family:Arial, Helvetica, sans-serif;font-size:20px;font-weight:bold;font-style:normal;fill:#122D4C;text-anchor:middle" x="1426.0" y="211.0">Radio setup</text>
+    <text id="text163" style="font-family:Arial, Helvetica, sans-serif;font-size:16.8px;font-weight:normal;font-style:normal;fill:#47617B;text-anchor:middle" x="1426.0" y="236.0">Calibration · Profiles</text>
+    <rect id="rect164" style="fill:#FFFFFF;stroke:#496D93;stroke-width:1.65" x="1302" y="319" width="248" height="82" rx="0" ry="0"/>
+    <text id="text165" style="font-family:Arial, Helvetica, sans-serif;font-size:20px;font-weight:bold;font-style:normal;fill:#122D4C;text-anchor:middle" x="1426.0" y="356.0">Link manager</text>
+    <text id="text166" style="font-family:Arial, Helvetica, sans-serif;font-size:16.8px;font-weight:normal;font-style:normal;fill:#47617B;text-anchor:middle" x="1426.0" y="381.0">LMP · Connection state</text>
+    <rect id="rect167" style="fill:#FFFFFF;stroke:#496D93;stroke-width:1.65" x="1302" y="419" width="248" height="82" rx="0" ry="0"/>
+    <text id="text168" style="font-family:Arial, Helvetica, sans-serif;font-size:20px;font-weight:bold;font-style:normal;fill:#122D4C;text-anchor:middle" x="1426.0" y="456.0">Secure Connections</text>
+    <text id="text169" style="font-family:Arial, Helvetica, sans-serif;font-size:16.8px;font-weight:normal;font-style:normal;fill:#47617B;text-anchor:middle" x="1426.0" y="481.0">SSP · P-256 · Key derivation</text>
+    <rect id="rect170" style="fill:#FFFFFF;stroke:#496D93;stroke-width:1.65" x="1302" y="519" width="248" height="82" rx="0" ry="0"/>
+    <text id="text171" style="font-family:Arial, Helvetica, sans-serif;font-size:20px;font-weight:bold;font-style:normal;fill:#122D4C;text-anchor:middle" x="1426.0" y="556.0">HCI controller</text>
+    <text id="text172" style="font-family:Arial, Helvetica, sans-serif;font-size:16.8px;font-weight:normal;font-style:normal;fill:#47617B;text-anchor:middle" x="1426.0" y="581.0">Commands · Events · ACL</text>
+    <text id="text173" style="font-family:Arial, Helvetica, sans-serif;font-size:18px;font-weight:bold;font-style:normal;fill:#47617B;text-anchor:middle" x="1426" y="637">CPU0   /   Bare metal</text>
+    <path id="path174" style="fill:none;stroke:#007861;stroke-width:2.4;stroke-linecap:butt;stroke-linejoin:miter" d="M 1190,215 L 1302,215"/>
+    <path id="path175" style="fill:#007861;stroke:none;stroke-width:0;stroke-linecap:butt;stroke-linejoin:miter" d="M 1302,215 L 1292.0,209.8 L 1292.0,220.2 Z"/>
+    <path id="path176" style="fill:#007861;stroke:none;stroke-width:0;stroke-linecap:butt;stroke-linejoin:miter" d="M 1190,215 L 1200.0,220.2 L 1200.0,209.8 Z"/>
+    <path id="path177" style="fill:none;stroke:#1F64B3;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter" d="M 1190,360 L 1302,360"/>
+    <path id="path178" style="fill:#1F64B3;stroke:none;stroke-width:0;stroke-linecap:butt;stroke-linejoin:miter" d="M 1302,360 L 1292.0,354.8 L 1292.0,365.2 Z"/>
+    <path id="path179" style="fill:none;stroke:#007861;stroke-width:2.6;stroke-linecap:butt;stroke-linejoin:miter" d="M 1302,460 L 1190,460"/>
+    <path id="path180" style="fill:#007861;stroke:none;stroke-width:0;stroke-linecap:butt;stroke-linejoin:miter" d="M 1190,460 L 1200.0,465.2 L 1200.0,454.8 Z"/>
+    <path id="path181" style="fill:none;stroke:#C34239;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter" d="M 1302,560 L 1190,560"/>
+    <path id="path182" style="fill:#C34239;stroke:none;stroke-width:0;stroke-linecap:butt;stroke-linejoin:miter" d="M 1190,560 L 1200.0,565.2 L 1200.0,554.8 Z"/>
+    <rect id="rect183" style="fill:#E4F6EF;stroke:#007861;stroke-width:1.4" x="1200" y="258" width="92" height="32" rx="0" ry="0"/>
+    <text id="text184" style="font-family:Arial, Helvetica, sans-serif;font-size:17px;font-weight:bold;font-style:normal;fill:#007861;text-anchor:middle" x="1246" y="280">AXI-Lite</text>
+    <text id="text185" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:bold;font-style:normal;fill:#007861;text-anchor:middle" x="1246" y="201">Config</text>
+    <text id="text186" style="font-family:Arial, Helvetica, sans-serif;font-size:17px;font-weight:bold;font-style:normal;fill:#1F64B3;text-anchor:middle" x="1246" y="346">RX</text>
+    <text id="text187" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:bold;font-style:normal;fill:#007861;text-anchor:middle" x="1246" y="446">Load</text>
+    <text id="text188" style="font-family:Arial, Helvetica, sans-serif;font-size:17px;font-weight:bold;font-style:normal;fill:#C34239;text-anchor:middle" x="1246" y="546">TX</text>
+  </g>
+  <g id="layer8" inkscape:groupmode="layer" inkscape:label="08  Board control and host transport">
+    <path id="path189" style="fill:none;stroke:#007861;stroke-width:2.4;stroke-linecap:butt;stroke-linejoin:miter" d="M 1354,656 L 1354,699 L 114,699 L 114,656"/>
+    <path id="path190" style="fill:#007861;stroke:none;stroke-width:0;stroke-linecap:butt;stroke-linejoin:miter" d="M 114,656 L 108.8,666.0 L 119.2,666.0 Z"/>
+    <path id="path191" style="fill:#007861;stroke:none;stroke-width:0;stroke-linecap:butt;stroke-linejoin:miter" d="M 1354,656 L 1348.8,666.0 L 1359.2,666.0 Z"/>
+    <rect id="rect192" style="fill:#FFFFFF;stroke:none;stroke-width:0" x="491" y="679" width="478" height="36" rx="0" ry="0"/>
+    <text id="text193" style="font-family:Arial, Helvetica, sans-serif;font-size:19px;font-weight:bold;font-style:normal;fill:#007861;text-anchor:middle" x="730" y="706">SPI   /   AD9361 initialization and calibration</text>
+    <rect id="rect194" style="fill:#F4F8FC;stroke:#496D93;stroke-width:1.8" x="32" y="742" width="1084" height="126" rx="0" ry="0"/>
+    <text id="text195" style="font-family:Arial, Helvetica, sans-serif;font-size:24px;font-weight:bold;font-style:normal;fill:#122D4C;text-anchor:middle" x="130" y="800">Linux host</text>
+    <text id="text196" style="font-family:Arial, Helvetica, sans-serif;font-size:18px;font-weight:normal;font-style:normal;fill:#47617B;text-anchor:middle" x="130" y="827">User space</text>
+    <rect id="rect197" style="fill:#FFFFFF;stroke:#496D93;stroke-width:1.65" x="237" y="766" width="269" height="78" rx="0" ry="0"/>
+    <text id="text198" style="font-family:Arial, Helvetica, sans-serif;font-size:20px;font-weight:bold;font-style:normal;fill:#122D4C;text-anchor:middle" x="371.5" y="801.0">BlueZ integration</text>
+    <text id="text199" style="font-family:Arial, Helvetica, sans-serif;font-size:17px;font-weight:normal;font-style:normal;fill:#47617B;text-anchor:middle" x="371.5" y="826.0">Pairing · Bond storage</text>
+    <rect id="rect200" style="fill:#FFFFFF;stroke:#496D93;stroke-width:1.65" x="532" y="766" width="262" height="78" rx="0" ry="0"/>
+    <text id="text201" style="font-family:Arial, Helvetica, sans-serif;font-size:20px;font-weight:bold;font-style:normal;fill:#122D4C;text-anchor:middle" x="663.0" y="801.0">L2CAP · SDP · HID</text>
+    <text id="text202" style="font-family:Arial, Helvetica, sans-serif;font-size:17px;font-weight:normal;font-style:normal;fill:#47617B;text-anchor:middle" x="663.0" y="826.0">Signaling · Services</text>
+    <rect id="rect203" style="fill:#FFFFFF;stroke:#496D93;stroke-width:1.65" x="820" y="766" width="272" height="78" rx="0" ry="0"/>
+    <text id="text204" style="font-family:Arial, Helvetica, sans-serif;font-size:20px;font-weight:bold;font-style:normal;fill:#122D4C;text-anchor:middle" x="956.0" y="801.0">HCI adapter</text>
+    <text id="text205" style="font-family:Arial, Helvetica, sans-serif;font-size:17px;font-weight:normal;font-style:normal;fill:#47617B;text-anchor:middle" x="956.0" y="826.0">Framing · libusb</text>
+    <rect id="rect206" style="fill:#E6F1FB;stroke:#496D93;stroke-width:1.65" x="1284" y="742" width="284" height="126" rx="0" ry="0"/>
+    <text id="text207" style="font-family:Arial, Helvetica, sans-serif;font-size:25px;font-weight:bold;font-style:normal;fill:#122D4C;text-anchor:middle" x="1426.0" y="801.0">CH32H417</text>
+    <text id="text208" style="font-family:Arial, Helvetica, sans-serif;font-size:20px;font-weight:normal;font-style:normal;fill:#47617B;text-anchor:middle" x="1426.0" y="826.0">USB bridge</text>
+    <path id="path209" style="fill:none;stroke:#007861;stroke-width:2.8;stroke-linecap:butt;stroke-linejoin:miter" d="M 1092,805 L 1284,805"/>
+    <path id="path210" style="fill:#007861;stroke:none;stroke-width:0;stroke-linecap:butt;stroke-linejoin:miter" d="M 1284,805 L 1274.0,799.8 L 1274.0,810.2 Z"/>
+    <path id="path211" style="fill:#007861;stroke:none;stroke-width:0;stroke-linecap:butt;stroke-linejoin:miter" d="M 1092,805 L 1102.0,810.2 L 1102.0,799.8 Z"/>
+    <text id="text212" style="font-family:Arial, Helvetica, sans-serif;font-size:19px;font-weight:bold;font-style:normal;fill:#007861;text-anchor:middle" x="1197" y="790">USB</text>
+    <path id="path213" style="fill:none;stroke:#007861;stroke-width:2.8;stroke-linecap:butt;stroke-linejoin:miter" d="M 1460,656 L 1460,742"/>
+    <path id="path214" style="fill:#007861;stroke:none;stroke-width:0;stroke-linecap:butt;stroke-linejoin:miter" d="M 1460,742 L 1465.2,732.0 L 1454.8,732.0 Z"/>
+    <path id="path215" style="fill:#007861;stroke:none;stroke-width:0;stroke-linecap:butt;stroke-linejoin:miter" d="M 1460,656 L 1454.8,666.0 L 1465.2,666.0 Z"/>
+    <text id="text216" style="font-family:Arial, Helvetica, sans-serif;font-size:17px;font-weight:bold;font-style:normal;fill:#007861;text-anchor:start" x="1476" y="705">UART</text>
+  </g>
+</svg>
