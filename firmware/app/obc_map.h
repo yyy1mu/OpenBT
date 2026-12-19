@@ -1,0 +1,2 @@
+#define OBC_CLOCK_BASE 0x43c10000u
+#define OBC_DAC_BASE 0x79024000u

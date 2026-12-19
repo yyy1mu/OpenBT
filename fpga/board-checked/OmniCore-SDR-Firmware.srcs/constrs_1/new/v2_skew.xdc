@@ -1,0 +1,3 @@
+set_bus_skew 4.000 -from [get_cells -hierarchical -filter {NAME =~ system_i/BR_RADIO_AXI_0/inst/guard/task_id_reg* && IS_SEQUENTIAL}] -to [get_cells -hierarchical -filter {NAME =~ system_i/BR_RADIO_AXI_0/inst/guard/id_meta_reg* && IS_SEQUENTIAL}]
+set_bus_skew 4.000 -from [get_cells -hierarchical -filter {NAME =~ system_i/mode_cdc/inst/held_reg* && IS_SEQUENTIAL}] -to [get_cells -hierarchical -filter {NAME =~ system_i/mode_cdc/inst/value_meta_reg* && IS_SEQUENTIAL}]
+set_bus_skew 4.000 -from [get_cells -hierarchical -filter {NAME =~ system_i/mode_cdc/inst/reply_reg* && IS_SEQUENTIAL}] -to [get_cells -hierarchical -filter {NAME =~ system_i/mode_cdc/inst/reply_meta_reg* && IS_SEQUENTIAL}]
